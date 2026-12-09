@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated": 1796665879,
-    "valid": 1797875479
+    "generated": 1796825979,
+    "valid": 1798035579
   },
   "people": {
     "186526": {
@@ -1590,7 +1590,8 @@
               {
                 "prefix": "fd10:127:2466::/48",
                 "maxLength": 64,
-                "netname": "SESS-NETWORK"
+                "netname": "SESS-NETWORK",
+                "geofeed": "https://sess.dn42/geofeed.csv"
               }
             ]
           }
@@ -1606,7 +1607,8 @@
               {
                 "prefix": "10.127.28.0/24",
                 "maxLength": 24,
-                "netname": "SESS-NETWORK"
+                "netname": "SESS-NETWORK",
+                "geofeed": "https://sess.dn42/geofeed.csv"
               }
             ],
             "ipv6": []
