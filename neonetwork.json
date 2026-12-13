@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated": 1796891648,
-    "valid": 1798101248
+    "generated": 1797179476,
+    "valid": 1798389076
   },
   "people": {
     "186526": {
@@ -689,6 +689,50 @@
               }
             ],
             "ipv6": []
+          }
+        }
+      ]
+    },
+    "Hazel": {
+      "info": {
+        "name": "Hazel",
+        "babel": [
+          "ko-1",
+          "en-3",
+          "zh-N"
+        ],
+        "contact": {
+          "email": "209647806+jianghazel@users.noreply.github.com"
+        },
+        "persona": {
+          "pgp": "2C02ED3EFF76BD8AD8DAEF2405701981E5241789"
+        },
+        "nic_hdl": "HAZEL"
+      },
+      "asns": [
+        {
+          "asn": 4242421277,
+          "owner": "Hazel",
+          "name": "HAZELNET-AS",
+          "source": "DN42",
+          "description": "HazelNet, AS4242421277",
+          "routes": {
+            "ipv4": [
+              {
+                "prefix": "10.127.77.0/24",
+                "maxLength": 29,
+                "netname": "HAZELNET-NEO-V4",
+                "geofeed": "http://geofeed.hazel.neo/geofeed.csv"
+              }
+            ],
+            "ipv6": [
+              {
+                "prefix": "fd10:127:1277::/48",
+                "maxLength": 64,
+                "netname": "HAZELNET-NEO-V6",
+                "geofeed": "http://geofeed.hazel.neo/geofeed.csv"
+              }
+            ]
           }
         }
       ]
@@ -3540,19 +3584,6 @@
       ]
     },
     {
-      "zone": "127.10.in-addr.arpa.",
-      "records": [
-        {
-          "dnskey": "257 3 13 QVgt1c+OlL9X9jrnD39njabYFCi2eEYjLI5AvpXT6HWAF1BbAOfNm/56 4OeU03oDcCgQ6zNQMV0FNPvrk53K0w==",
-          "ds": "22312 13 2 16859deddc7966541b4507d4612b00ea6fb95b2773e51d4bcc201e16f6178b0f"
-        },
-        {
-          "dnskey": "257 3 15 PWTkwcNA5jJqNYSsyeHt0xnxh1wZQ5//UmMuMPi5DlU=",
-          "ds": "22644 15 2 ba8389bd2f3ea36b7280a9a166fa3cc05d6af53a3ff987e62d37cf401d2c380b"
-        }
-      ]
-    },
-    {
       "zone": "7.2.1.0.0.1.d.f.ip6.arpa.",
       "records": [
         {
@@ -3571,6 +3602,19 @@
         {
           "dnskey": "257 3 13 Ce5f5qBqBQG4LhNl90pVohBmT68mVxf/3lTo+RdMK7D9e0lu/L3gHIg8 n6w1aqcWmKr9V4SnYvdtIqK1GIaNzA==",
           "ds": "12417 13 2 e38157e8eeef9dbe0a68b5dabf6993f3b28859512f7aa6cb43935b69305a4132"
+        }
+      ]
+    },
+    {
+      "zone": "127.10.in-addr.arpa.",
+      "records": [
+        {
+          "dnskey": "257 3 13 QVgt1c+OlL9X9jrnD39njabYFCi2eEYjLI5AvpXT6HWAF1BbAOfNm/56 4OeU03oDcCgQ6zNQMV0FNPvrk53K0w==",
+          "ds": "22312 13 2 16859deddc7966541b4507d4612b00ea6fb95b2773e51d4bcc201e16f6178b0f"
+        },
+        {
+          "dnskey": "257 3 15 PWTkwcNA5jJqNYSsyeHt0xnxh1wZQ5//UmMuMPi5DlU=",
+          "ds": "22644 15 2 ba8389bd2f3ea36b7280a9a166fa3cc05d6af53a3ff987e62d37cf401d2c380b"
         }
       ]
     }
