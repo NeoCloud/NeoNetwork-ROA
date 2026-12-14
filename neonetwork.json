@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated": 1797219497,
-    "valid": 1798429097
+    "generated": 1797264755,
+    "valid": 1798474355
   },
   "people": {
     "186526": {
@@ -689,50 +689,6 @@
               }
             ],
             "ipv6": []
-          }
-        }
-      ]
-    },
-    "Hazel": {
-      "info": {
-        "name": "Hazel",
-        "babel": [
-          "ko-1",
-          "en-3",
-          "zh-N"
-        ],
-        "contact": {
-          "email": "209647806+jianghazel@users.noreply.github.com"
-        },
-        "persona": {
-          "pgp": "2C02ED3EFF76BD8AD8DAEF2405701981E5241789"
-        },
-        "nic_hdl": "HAZEL"
-      },
-      "asns": [
-        {
-          "asn": 4242421277,
-          "owner": "Hazel",
-          "name": "HAZELNET-AS",
-          "source": "DN42",
-          "description": "HazelNet, AS4242421277",
-          "routes": {
-            "ipv4": [
-              {
-                "prefix": "10.127.77.0/24",
-                "maxLength": 29,
-                "netname": "HAZELNET-NEO-V4",
-                "geofeed": "http://geofeed.hazel.neo/geofeed.csv"
-              }
-            ],
-            "ipv6": [
-              {
-                "prefix": "fd10:127:1277::/48",
-                "maxLength": 64,
-                "netname": "HAZELNET-NEO-V6",
-                "geofeed": "http://geofeed.hazel.neo/geofeed.csv"
-              }
-            ]
           }
         }
       ]

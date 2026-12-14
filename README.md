@@ -2,85 +2,84 @@
 
 ## Entity table
 
-| Name              | Email                                         | Telegram                  |
-|-------------------|-----------------------------------------------|---------------------------|
-| 186526            | i@186526.xyz                                  | real186526                |
-| A1ca7raz          | aya@wtm.moe                                   |                           |
-| ACh Sulfate       | dex@libart.so                                 |                           |
-| Afnooi-Neo        | info@115411.xyz                               | @wangyouweis              |
-| AndyZhou          | andyzhou058@gmail.com                         | @andyzhou058              |
-| CDUBS             | noc@cdubs.tech                                |                           |
-| COWGL             | littlecow.moomoomoo@gmail.com                 |                           |
-| Cupkappu          | cup@kust.ga                                   | kifuc                     |
-| DannyAAM          | danny@saru.moe                                | danny8376                 |
-| David Liu         | david@fixmix.tech                             | p0tat05                   |
-| Edward_P          | edward@edward-p.xyz                           | @Edward_P                 |
-| Hanako            | hanako_ko@outlook.jp                          | koizumi_k                 |
-| Hat               | dn42@hats-mail.com                            |                           |
-| Hawkins Sherpherd | haksrpd@outlook.com                           | haksrpd                   |
-| Hazel             | 209647806+jianghazel@users.noreply.github.com |                           |
-| iu_yang1          | iu_yang1@foxmail.com                          | iu_yang1                  |
-| James58899        |                                               |                           |
-| JerryXiao         | neonet@mail.jerryxiao.cc                      | JerryXiao                 |
-| Junde Yhi         | neonetwork@yhi.moe                            | lmy441900                 |
-| KusakabeSi        | dn42@kskb.eu.org                              | KusakabeSi                |
-| LINE-NZ           | dn42@line.co.nz                               |                           |
-| LUKK              | yingluqwq@duck.com                            |                           |
-| Lan Tian          |                                               |                           |
-| LibreHouse        | i+noc@outv.im                                 | outvi                     |
-| Lilybouquet       | lilybouquet@lilynet.work                      | Lilybouquet               |
-| Moe               | noc@moeternet.com                             | @moeternet                |
-| MoeDove LLC       | admin@moedove.com                             |                           |
-| NBK888            | chenruomu04@gmail.com                         |                           |
-| Ndoskrnl          | lollipop.studio.cn@gmail.com                  |                           |
-| Nedifinita        | nedifinita@proton.me                          |                           |
-| Neo_Chen          | chenkolei@gmail.com                           | Neo_Chen                  |
-| Razuritta         | i@razuritta.me                                |                           |
-| Ren Baoshuo       | i@baoshuo.ren                                 | baoshuo                   |
-| Rosmontic         | Rosmontis233@hotmail.com                      | Rosmontis233              |
-| SUNNET            |                                               |                           |
-| SessX6cf          | sessionhu@outlook.com                         |                           |
-| SiroNeko          | neo@sironeko.moe                              | LZY_xiaobai               |
-| Staph             | staph@aosc.io                                 | Staph                     |
-| SteveYi           | info@steveyi.net                              | steveyiyo                 |
-| SyllaBear         | bear@koala.gq                                 |                           |
-| TES286            | tes286@tes286.top                             |                           |
-| TsingYao          | yujintong@126.com                             | yujintong                 |
-| Twilight          |                                               |                           |
-| Clement VILLISEK  | clement@villisek.fr                           |                           |
-| Xiaoxi654         | i@izm.im                                      |                           |
-| XieXiLin          | support@xiexilin.com                          | XieXiLin                  |
-| YUZU              | yuzu23234@gmail.com                           |                           |
-| YZYMC             | yzymc@yzynetwork.org                          |                           |
-| Yangfl Network    |                                               |                           |
-| Yitong Dang       | tomdang@naivetomcat.cn                        | @naivetomcat              |
-| Yukari            | i@0x7f.cc                                     | YukariChiba               |
-| Yura              | yurachan@etlgr.com                            | @noc2464                  |
-| Yux Zhu           | me@yux.im                                     |                           |
-| Qin Yuzhen        | 1@jin-dan.site                                |                           |
-| alanyhq           |                                               | alanyhq                   |
-| caxap             | yrdw@protonmail.com                           |                           |
-| chanceyan         | edwardchanceyan@gmail.com                     | @Edwardchanceyan          |
-| frank             |                                               |                           |
-| fthasdd           | fthasdd@largerworld.cc                        |                           |
-| funnysyc          | yc.s@outlook.com                              | funnysyc                  |
-| HuajiTech         | noc@huajitech.net                             | huajitech                 |
-| iEdon             |                                               |                           |
-| Icecat            | icecat@catio.network                          | fakeicecat                |
-| leedagee          | leedageea@gmail.com                           | leedagee                  |
-| liangjw           | dn42@cas7.moe                                 | liangjw                   |
-| licson            | admin@licson.net                              | licson                    |
-| lilydjwg          | lilydjwg@gmail.com                            | @lilydjwg                 |
-| linmontfurry      | admin@furry.blue                              | @bvhsh                    |
-| MagicNeko         | noc@koishi.moe                                | Mirs322                   |
-| mark22k           | neo@mk16.de                                   |                           |
-| nekoid            | info@nekoid.cc                                | nekonull_ptr              |
-| Alexey Boldyrev   | ne-vlezay80@yandex.ru                         |                           |
-| Ricky8955555      | 397050061@qq.com                              | ricky8955555              |
-| septs             | bgp@septs.email                               | septs                     |
-| starstorm42       | startstorm@disroot.org                        |                           |
-| Stone Fox         | stone@unix.dog                                |                           |
-| undefined-moe     | i@undefined.moe                               | webpack_exports_undefined |
+| Name              | Email                         | Telegram                  |
+|-------------------|-------------------------------|---------------------------|
+| 186526            | i@186526.xyz                  | real186526                |
+| A1ca7raz          | aya@wtm.moe                   |                           |
+| ACh Sulfate       | dex@libart.so                 |                           |
+| Afnooi-Neo        | info@115411.xyz               | @wangyouweis              |
+| AndyZhou          | andyzhou058@gmail.com         | @andyzhou058              |
+| CDUBS             | noc@cdubs.tech                |                           |
+| COWGL             | littlecow.moomoomoo@gmail.com |                           |
+| Cupkappu          | cup@kust.ga                   | kifuc                     |
+| DannyAAM          | danny@saru.moe                | danny8376                 |
+| David Liu         | david@fixmix.tech             | p0tat05                   |
+| Edward_P          | edward@edward-p.xyz           | @Edward_P                 |
+| Hanako            | hanako_ko@outlook.jp          | koizumi_k                 |
+| Hat               | dn42@hats-mail.com            |                           |
+| Hawkins Sherpherd | haksrpd@outlook.com           | haksrpd                   |
+| iu_yang1          | iu_yang1@foxmail.com          | iu_yang1                  |
+| James58899        |                               |                           |
+| JerryXiao         | neonet@mail.jerryxiao.cc      | JerryXiao                 |
+| Junde Yhi         | neonetwork@yhi.moe            | lmy441900                 |
+| KusakabeSi        | dn42@kskb.eu.org              | KusakabeSi                |
+| LINE-NZ           | dn42@line.co.nz               |                           |
+| LUKK              | yingluqwq@duck.com            |                           |
+| Lan Tian          |                               |                           |
+| LibreHouse        | i+noc@outv.im                 | outvi                     |
+| Lilybouquet       | lilybouquet@lilynet.work      | Lilybouquet               |
+| Moe               | noc@moeternet.com             | @moeternet                |
+| MoeDove LLC       | admin@moedove.com             |                           |
+| NBK888            | chenruomu04@gmail.com         |                           |
+| Ndoskrnl          | lollipop.studio.cn@gmail.com  |                           |
+| Nedifinita        | nedifinita@proton.me          |                           |
+| Neo_Chen          | chenkolei@gmail.com           | Neo_Chen                  |
+| Razuritta         | i@razuritta.me                |                           |
+| Ren Baoshuo       | i@baoshuo.ren                 | baoshuo                   |
+| Rosmontic         | Rosmontis233@hotmail.com      | Rosmontis233              |
+| SUNNET            |                               |                           |
+| SessX6cf          | sessionhu@outlook.com         |                           |
+| SiroNeko          | neo@sironeko.moe              | LZY_xiaobai               |
+| Staph             | staph@aosc.io                 | Staph                     |
+| SteveYi           | info@steveyi.net              | steveyiyo                 |
+| SyllaBear         | bear@koala.gq                 |                           |
+| TES286            | tes286@tes286.top             |                           |
+| TsingYao          | yujintong@126.com             | yujintong                 |
+| Twilight          |                               |                           |
+| Clement VILLISEK  | clement@villisek.fr           |                           |
+| Xiaoxi654         | i@izm.im                      |                           |
+| XieXiLin          | support@xiexilin.com          | XieXiLin                  |
+| YUZU              | yuzu23234@gmail.com           |                           |
+| YZYMC             | yzymc@yzynetwork.org          |                           |
+| Yangfl Network    |                               |                           |
+| Yitong Dang       | tomdang@naivetomcat.cn        | @naivetomcat              |
+| Yukari            | i@0x7f.cc                     | YukariChiba               |
+| Yura              | yurachan@etlgr.com            | @noc2464                  |
+| Yux Zhu           | me@yux.im                     |                           |
+| Qin Yuzhen        | 1@jin-dan.site                |                           |
+| alanyhq           |                               | alanyhq                   |
+| caxap             | yrdw@protonmail.com           |                           |
+| chanceyan         | edwardchanceyan@gmail.com     | @Edwardchanceyan          |
+| frank             |                               |                           |
+| fthasdd           | fthasdd@largerworld.cc        |                           |
+| funnysyc          | yc.s@outlook.com              | funnysyc                  |
+| HuajiTech         | noc@huajitech.net             | huajitech                 |
+| iEdon             |                               |                           |
+| Icecat            | icecat@catio.network          | fakeicecat                |
+| leedagee          | leedageea@gmail.com           | leedagee                  |
+| liangjw           | dn42@cas7.moe                 | liangjw                   |
+| licson            | admin@licson.net              | licson                    |
+| lilydjwg          | lilydjwg@gmail.com            | @lilydjwg                 |
+| linmontfurry      | admin@furry.blue              | @bvhsh                    |
+| MagicNeko         | noc@koishi.moe                | Mirs322                   |
+| mark22k           | neo@mk16.de                   |                           |
+| nekoid            | info@nekoid.cc                | nekonull_ptr              |
+| Alexey Boldyrev   | ne-vlezay80@yandex.ru         |                           |
+| Ricky8955555      | 397050061@qq.com              | ricky8955555              |
+| septs             | bgp@septs.email               | septs                     |
+| starstorm42       | startstorm@disroot.org        |                           |
+| Stone Fox         | stone@unix.dog                |                           |
+| undefined-moe     | i@undefined.moe               | webpack_exports_undefined |
 
 ## AS table
 
@@ -167,7 +166,6 @@
 | DN42       | AS4242421037 | LibreHouse       | LibreHouse                                                      |
 | DN42       | AS4242421181 | nevlezay80       | AS-NEVLEZAY-DN42                                                |
 | DN42       | AS4242421214 | SteveYi          | Yi-Network                                                      |
-| DN42       | AS4242421277 | Hazel            | HAZELNET-AS                                                     |
 | DN42       | AS4242421331 | Yukari           | Niantic Network                                                 |
 | DN42       | AS4242421332 | Yukari           | Niantic Network CN                                              |
 | DN42       | AS4242421510 | YUZU             | YUZU-AS                                                         |
@@ -356,8 +354,6 @@
 | AS4242421037 | LibreHouse                      | subnet   | 10.127.8.0/26            |                       |
 | AS4242421181 | AS-NEVLEZAY-DN42                | subnet   | 10.127.192.0/24          |                       |
 | AS4242421214 | Yi Global VPN                   | subnet   | 10.127.124.0/29          |                       |
-| AS4242421277 | HAZELNET-NEO-V4                 | subnet   | 10.127.77.0/24           |                       |
-| AS4242421277 | HAZELNET-NEO-V6                 | subnet   | fd10:127:1277::/48       |                       |
 | AS4242421332 | NetUnion-IPv4                   | subnet   | 10.127.132.0/24          |                       |
 | AS4242421332 | NetUnion-IPv6                   | subnet   | fd10:127:1332::/48       |                       |
 | AS4242421510 | YUZU-NETWORK-NEO                | subnet   | 10.127.129.0/24          |                       |
@@ -443,7 +439,6 @@
 10.127.66.0/23
 10.127.69.0/24
 10.127.73.0/24
-10.127.77.0/24
 10.127.80.0/24
 10.127.88.0/24
 10.127.90.0/24
@@ -507,7 +502,6 @@ fd10:127:238::/46
 fd10:127:286::/48
 fd10:127:308::/48
 fd10:127:1100::/48
-fd10:127:1277::/48
 fd10:127:1332::/48
 fd10:127:1488::/48
 fd10:127:1573::/48
@@ -577,8 +571,7 @@ fd10:127:ffff:53::/64
 10.127.70.0/23
 10.127.72.0/24
 10.127.74.0/23
-10.127.76.0/24
-10.127.78.0/23
+10.127.76.0/22
 10.127.81.0/24
 10.127.82.0/23
 10.127.84.0/22
@@ -780,14 +773,7 @@ fd10:127:1110::/44
 fd10:127:1120::/43
 fd10:127:1140::/42
 fd10:127:1180::/41
-fd10:127:1200::/42
-fd10:127:1240::/43
-fd10:127:1260::/44
-fd10:127:1270::/46
-fd10:127:1274::/47
-fd10:127:1276::/48
-fd10:127:1278::/45
-fd10:127:1280::/41
+fd10:127:1200::/40
 fd10:127:1300::/43
 fd10:127:1320::/44
 fd10:127:1330::/47
@@ -1063,5 +1049,5 @@ fd10:127:ffff:8000::/49
 
 | IP Version   | Total      | Used       | Free       | Percent Used   | Percent Free   |
 |--------------|------------|------------|------------|----------------|----------------|
-| IPv4         | 65536      | 17741      | 47795      | 27.07%         | 72.93%         |
-| IPv6         | 7.9228e+28 | 7.0118e+25 | 7.9158e+28 | 0.09%          | 99.91%         |
+| IPv4         | 65536      | 17485      | 48051      | 26.68%         | 73.32%         |
+| IPv6         | 7.9228e+28 | 6.8909e+25 | 7.9159e+28 | 0.09%          | 99.91%         |
